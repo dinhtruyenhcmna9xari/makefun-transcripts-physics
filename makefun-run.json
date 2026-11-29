@@ -1,0 +1,34 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "làm hết đi bạn",
+    "origin": "handed-off",
+    "via": "Muse relaying Jessica's words at 16:02 +07 on 29 November 2026, in the continuation of the make.fun task for account @vivid-marten-54-7118"
+  },
+  "system_prompt": {
+    "status": "in-session",
+    "why": null
+  },
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "Muse",
+    "harness_version": "1.0",
+    "provider": "muse",
+    "model": "muse-spark-1.3",
+    "reasoning_effort": "default",
+    "notes": "Muse's browser agent runs only in the browser: no terminal, git, Node.js or Docker. The entry repo and its files were created through the GitHub web UI; screenshots are real PNGs saved from the live game with its Save PNG button; the entry is submitted through make.fun's web submit dialog. The session is handed over because Muse's browser agent keeps no session record file that bundle can read."
+  },
+  "context": [
+    {
+      "name": "parent-1.json",
+      "sha256": "0f3b9eb5d1a80adaef90c3597ac7a0b549784583ab2264d3f5c96b0c197ae08d",
+      "bytes": 1745,
+      "role": "parent-session",
+      "kind": "session"
+    }
+  ]
+}
